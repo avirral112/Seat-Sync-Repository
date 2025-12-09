@@ -1,0 +1,5 @@
+{
+  "name": "SheetSync",
+  "description": "A powerful client-side tool to merge multiple Excel files into a single workbook while preserving data and sheet structure.",
+  "requestFramePermissions": []
+}
